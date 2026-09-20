@@ -34,6 +34,7 @@ const AIRPORTS = {
     MSP: { lat: 44.8848, lng: -93.2223, city: "Minneapolis" },
     DTW: { lat: 42.2124, lng: -83.3534, city: "Detroit" },
     YYZ: { lat: 43.6777, lng: -79.6248, city: "Toronto" },
+    SLC: { lat: 40.7899, lng: -111.8791, city: "Salt Lake City" },
 
     // ── Asia ──────────────────────────────
     PEK: { lat: 40.0799, lng: 116.6031, city: "Beijing Capital" },
@@ -151,4 +152,10 @@ const FLIGHTS = [
     { date: "2026-07-10", from: "DEN", to: "SFO", airline: "UA" },
     { date: "2026-07-12", from: "SFO", to: "IAH", airline: "UA" },
     { date: "2026-07-16", from: "IAH", to: "SFO", airline: "UA" },
+    { date: "2026-08-29", from: "SFO", to: "EWR", airline: "UA" },
+    { date: "2026-09-03", from: "EWR", to: "SLC", airline: "DL" },
+    { date: "2026-09-07", from: "SLC", to: "BOS", airline: "DL" },
+    { date: "2026-09-11", from: "BOS", to: "EWR", airline: "UA" },
+    { date: "2026-09-13", from: "EWR", to: "IAD", airline: "UA" },
+    { date: "2026-09-14", from: "IAD", to: "SFO", airline: "UA" },
 ];
