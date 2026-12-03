@@ -158,4 +158,9 @@ const FLIGHTS = [
     { date: "2026-09-11", from: "BOS", to: "EWR", airline: "UA" },
     { date: "2026-09-13", from: "EWR", to: "IAD", airline: "UA" },
     { date: "2026-09-14", from: "IAD", to: "SFO", airline: "UA" },
+    { date: "2026-10-26", from: "SFO", to: "LAX", airline: "UA" },
+    { date: "2026-10-29", from: "LAX", to: "SFO", airline: "UA" },
+    { date: "2026-11-26", from: "SFO", to: "LAS", airline: "UA" },
+    { date: "2026-11-29", from: "LAS", to: "SAN", airline: "WN" },
+    { date: "2026-12-03", from: "SAN", to: "SFO", airline: "AS" },
 ];
