@@ -10,6 +10,7 @@
 const AIRPORTS = {
     // ── North America ─────────────────────
     SFO: { lat: 37.6213, lng: -122.3790, city: "San Francisco" },
+    OAK: { lat: 37.7213, lng: -122.2208, city: "Oakland" },
     LAX: { lat: 33.9425, lng: -118.4081, city: "Los Angeles" },
     BUR: { lat: 34.2007, lng: -118.3585, city: "Burbank" },
     SAN: { lat: 32.7338, lng: -117.1933, city: "San Diego" },
@@ -162,5 +163,5 @@ const FLIGHTS = [
     { date: "2026-10-29", from: "LAX", to: "SFO", airline: "UA" },
     { date: "2026-11-26", from: "SFO", to: "LAS", airline: "UA" },
     { date: "2026-11-29", from: "LAS", to: "SAN", airline: "WN" },
-    { date: "2026-12-03", from: "SAN", to: "SFO", airline: "AS" },
+    { date: "2026-12-03", from: "SAN", to: "OAK", airline: "AS" },
 ];
